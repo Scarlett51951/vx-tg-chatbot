@@ -1,0 +1,5 @@
+[
+  {"wxid": "FILL_ME_AFTER_PRINT_GROUPS@chatroom", "label": "示例美股群",     "flavor": "stocks"},
+  {"wxid": "FILL_ME_AFTER_PRINT_GROUPS@chatroom", "label": "示例 AI 群",     "flavor": "ai"},
+  {"wxid": "FILL_ME_AFTER_PRINT_GROUPS@chatroom", "label": "示例通用群",     "flavor": "generic"}
+]

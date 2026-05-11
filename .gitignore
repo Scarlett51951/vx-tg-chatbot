@@ -1,0 +1,36 @@
+# 敏感数据
+.env
+all_keys.json
+config.json
+# 用户自己的群配置 (拷贝 summary/groups.example.json 到 summary/groups.json 后填写)
+summary/groups.json
+
+# 解密产物 / 运行时
+decrypted/*
+!decrypted/.keep
+state/*
+!state/.keep
+logs/*
+!logs/.keep
+
+# 上游 git 不进我们仓库 (代码本体进, 但 .git 排除)
+upstream/.git/
+# 上游编译产物 (每个机器自行编译, 见 scripts/setup.sh)
+upstream/find_all_keys_macos
+upstream/find_all_keys
+upstream/find_image_key
+upstream/decrypt_images
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
